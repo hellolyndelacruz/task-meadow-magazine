@@ -351,3 +351,74 @@ a{text-underline-offset:.18em;text-decoration-thickness:1px}
 .cc-meta{color:#fbf0d6}
 .masthead .by,.foot-mast .by{font-size:max(.26em,16px)}
 .pdf-face{padding:16px}
+
+/* ===== Magazine cover hero ===== */
+:root{--didone:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;--cover:#b83f3f}
+.cover{padding:48px 0 72px;overflow:hidden}
+.cover-stage{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:72px;align-items:center}
+.stack,.mag{grid-area:1/1;justify-self:center;width:min(100%,520px);aspect-ratio:4/5}
+.stack{position:relative}
+.back{position:absolute;inset:0;overflow:hidden;background:#2b3022;container-type:inline-size;box-shadow:0 24px 40px -22px rgba(34,40,27,.6)}
+.back img{width:100%;height:100%;object-fit:cover;filter:saturate(.95)}
+.back::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),transparent 35%,transparent 60%,rgba(0,0,0,.45))}
+.b1{--t:translateX(-30%) rotate(-10deg) scale(.88);transform:var(--t)}
+.b2{--t:translateX(24%) rotate(8deg) scale(.9);transform:var(--t)}
+.bk-title{position:absolute;z-index:1;top:3cqw;left:0;right:0;text-align:center;font:900 27cqw/.85 var(--didone);color:#fff;letter-spacing:-.02em}
+.bk-line{position:absolute;z-index:1;left:6cqw;bottom:7cqw;font:italic 700 9cqw/.95 var(--didone);color:#fff}
+
+.mag{position:relative;z-index:2;background:radial-gradient(120% 80% at 50% 30%,#cf4c4c,var(--cover) 60%,#9c3030);overflow:hidden;container-type:inline-size;box-shadow:0 40px 70px -30px rgba(34,40,27,.75),0 6px 14px -6px rgba(34,40,27,.35);transform-style:preserve-3d;transition:transform .5s var(--ease)}
+.mag::after{content:"";position:absolute;inset:0;z-index:4;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.16),transparent 38%,transparent 70%,rgba(255,255,255,.06))}
+.mag-top{position:absolute;z-index:3;top:3.2cqw;left:5cqw;right:5cqw;display:flex;justify-content:space-between;margin:0;font:600 2.2cqw/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#fde9d2}
+.mag-title{position:absolute;z-index:1;top:6.5cqw;left:0;right:0;margin:0;text-align:center;font:900 29cqw/.82 var(--didone);letter-spacing:-.025em;color:#fdf1e2;white-space:nowrap}
+.mt-task{position:absolute;left:6cqw;top:-1.5cqw;font:italic 700 6.4cqw/1 var(--didone);letter-spacing:0;color:#ffd98a}
+.mag-star{position:absolute;z-index:2;left:50%;bottom:0;width:104cqw;max-width:none;transform:translateX(-50%);filter:drop-shadow(0 10px 24px rgba(60,10,10,.35))}
+.cl{position:absolute;z-index:3;color:#fff;width:23cqw;text-shadow:0 1px 10px rgba(60,10,10,.35)}
+.cl p{margin:0 0 2.6cqw}
+.cl-left{left:4cqw;top:43cqw}
+.cl-right{right:4cqw;top:43cqw;text-align:right}
+.cl-big{font:900 7.4cqw/.88 var(--didone)}
+.cl-big em{font-style:italic;font-weight:500;color:#ffd98a}
+.cl-sm{font:500 2.25cqw/1.35 var(--mono);letter-spacing:.04em;text-transform:uppercase}
+.cl-sm b{color:#ffd98a;font-weight:600}
+.cl-num{font:900 13cqw/.8 var(--didone)}
+.cl-num span{display:block;font:600 2.3cqw/1.6 var(--mono);letter-spacing:.14em}
+.cl-bottom{position:absolute;z-index:3;left:5cqw;right:22cqw;bottom:5cqw;margin:0;font:700 7.4cqw/.95 var(--didone);color:#fff;text-shadow:0 2px 22px rgba(0,0,0,.45)}
+.cl-bottom em{font-style:italic;font-weight:500;color:#ffd98a}
+.cl-kick{display:table;font:600 2.2cqw/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;background:#fde9d2;color:var(--cover);padding:1cqw 1.6cqw;margin-bottom:2cqw;text-shadow:none}
+.barcode{position:absolute;z-index:3;right:4cqw;bottom:4.5cqw;width:15cqw;height:auto;background:#fff;padding:1.2cqw 1.2cqw .4cqw}
+
+.cover-side .coverlines{list-style:none;margin:0;padding:0;border:0}
+.cs-dek{font:italic 400 clamp(22px,2vw,28px)/1.35 var(--serif);color:var(--ink2);margin:0 0 26px}
+.cover-side .inside-h{margin-top:40px;font-family:var(--didone);font-size:30px}
+
+/* fashion-magazine display type for section openers */
+.sec-head h2{font-family:var(--didone);font-weight:900;letter-spacing:-.025em;line-height:.95}
+.foot-mast{font-family:var(--didone)}
+
+@media (prefers-reduced-motion:no-preference){
+  .js .mag{animation:coverIn 1.1s var(--ease) both .1s}
+  .js .back{animation:fan 1.2s var(--ease) both .55s}
+  .js .mag-title .ch{display:inline-block;transform:translateY(110%);opacity:0;animation:rise .9s var(--ease) forwards;animation-delay:calc(var(--i)*60ms + 450ms)}
+  .js .mt-task{opacity:0;animation:fadein .6s ease forwards 1s}
+  .js .mag-star{opacity:0;animation:starIn 1.1s var(--ease) forwards .75s}
+  .js .cl,.js .cl-bottom,.js .barcode,.js .mag-top{opacity:0;animation:fadein .7s ease forwards 1.35s}
+  .js .cover-side{opacity:0;transform:translateY(18px);animation:up .9s var(--ease) forwards 1.1s}
+}
+@keyframes coverIn{from{opacity:0;transform:translateY(60px) rotate(-4deg) scale(.96)}to{opacity:1;transform:none}}
+@keyframes fan{from{transform:none;opacity:0}to{transform:var(--t);opacity:1}}
+@keyframes starIn{from{opacity:0;transform:translateX(-50%) translateY(6%)}to{opacity:1;transform:translateX(-50%)}}
+
+@media (max-width:980px){
+  .cover-stage{grid-template-columns:1fr;gap:56px}
+  .stack,.mag{width:min(78vw,520px)}
+  .b1{--t:translateX(-16%) rotate(-8deg) scale(.9)}
+  .b2{--t:translateX(14%) rotate(7deg) scale(.9)}
+}
+@media (max-width:520px){.stack,.mag{width:84vw}.cover{padding-top:32px}}
+.mag-title{top:10cqw;font-size:22.5cqw}
+.mt-task{left:0;right:0;top:-5cqw;text-align:center;font-size:5.2cqw}
+.b2{--t:translateX(17%) rotate(8deg) scale(.9)}
+.cover-stage{gap:104px}
+@media (max-width:980px){.cover-stage{gap:56px}}
+.mag-title{top:12.5cqw;font-size:20.5cqw;letter-spacing:-.03em}.mt-task{top:-5.6cqw}.bk-title{font-size:20cqw}
+.mag-title{font-size:19.6cqw}

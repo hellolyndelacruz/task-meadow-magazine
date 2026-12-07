@@ -14,7 +14,7 @@
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   // Masthead: split letters so they can rise in like type being set
-  var m = document.querySelector(".masthead");
+  var m = document.querySelector(".mag-title");
   if (m && !reduce) {
     var i = 0;
     Array.prototype.slice.call(m.childNodes).forEach(function (n) {
@@ -121,4 +121,17 @@
         btn.textContent = label; btn.disabled = false;
       });
   });
+})();
+
+// Cover: a gentle tilt that follows the pointer, like holding the issue
+(function () {
+  var stage = document.querySelector(".cover-stage"), mag = document.querySelector(".mag");
+  if (!stage || !mag || !window.matchMedia("(hover: hover) and (prefers-reduced-motion: no-preference)").matches) return;
+  var raf = 0;
+  stage.addEventListener("pointermove", function (e) {
+    var r = mag.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(function () { mag.style.transform = "perspective(1200px) rotateY(" + (x * 6).toFixed(2) + "deg) rotateX(" + (-y * 6).toFixed(2) + "deg)"; });
+  });
+  stage.addEventListener("pointerleave", function () { cancelAnimationFrame(raf); mag.style.transform = ""; });
 })();
