@@ -10,7 +10,7 @@
 <meta property="og:image" content="assets/swiss/matterhorn.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,700;0,6..96,900;1,6..96,500;1,6..96,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,400;1,9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@500;600&family=Caveat:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -201,8 +201,16 @@
 <!-- CERTIFICATES -->
 <section id="credentials" class="sec tint" aria-labelledby="cred-h">
   <div class="wrap">
-    <header class="sec-head"><div class="run"><span>Credentials</span><span>Task Meadow Journal · p.05</span></div><h2 id="cred-h">Certificates &amp; Training</h2><p class="dek">All completed in 2026. Select a certificate to view it in full.</p></header>
-    <div class="certs">
+    <header class="sec-head"><div class="run"><span>Credentials</span><span>Task Meadow Journal · p.05</span></div><h2 id="cred-h">Certificates &amp; Training</h2><p class="dek">All completed in 2026. Pick a card from the stack to read about it.</p></header>
+    <div class="cert-deck">
+      <div class="deck" aria-label="Certificates, select one to read about it">
+        <button type="button" class="dcard" data-c="0" aria-controls="cert-panel" style="--c:var(--olive)"><span class="dc-top"><span>Certificate</span><i>Clinovate</i></span><img src="assets/certs/cert-clinovate-mva.png" alt="" loading="lazy"><b>Medical Virtual Assistance</b><span class="dc-foot"><span>Nov 15, 2026</span><span>Open ↗</span></span></button>
+        <button type="button" class="dcard" data-c="1" aria-controls="cert-panel" style="--c:var(--ink)"><span class="dc-top"><span>Certificate</span><i>HIPAA</i></span><img src="assets/certs/cert-hipaa-training-us.png" alt="" loading="lazy"><b>HIPAA Compliance Training</b><span class="dc-foot"><span>Nov 15, 2026</span><span>Open ↗</span></span></button>
+        <button type="button" class="dcard" data-c="2" aria-controls="cert-panel" style="--c:var(--red)"><span class="dc-top"><span>Certificate</span><i>Stampwell</i></span><span class="dc-pdf"><span class="mono">Certificate of completion</span><em>HIPAA Basics</em><span>Marilyn Dela Cruz</span></span><b>HIPAA Basics</b><span class="dc-foot"><span>Nov 15, 2026</span><span>Open ↗</span></span></button>
+        <button type="button" class="dcard" data-c="3" aria-controls="cert-panel" style="--c:var(--gold)"><span class="dc-top"><span>Certificate</span><i>YBVA</i></span><img src="assets/certs/cert-ybva-gva-mastery.jpg" alt="" loading="lazy"><b>General VA Mastery Course</b><span class="dc-foot"><span>Completed</span><span>Open ↗</span></span></button>
+        <button type="button" class="dcard" data-c="4" aria-controls="cert-panel" style="--c:var(--olive-d)"><span class="dc-top"><span>Certificate</span><i>Social Armi</i></span><img src="assets/certs/cert-social-armi-smm.jpg" alt="" loading="lazy"><b>Social Media Management</b><span class="dc-foot"><span>Nov 29, 2026</span><span>Open ↗</span></span></button>
+      </div>
+      <div class="cert-panel" id="cert-panel" aria-live="polite">
       <article class="cert"><a href="assets/certs/cert-clinovate-mva.png" target="_blank" rel="noopener"><img src="assets/certs/cert-clinovate-mva.png" alt="Medical Virtual Assistance certificate from Clinovate Virtual" loading="lazy"></a>
         <h3>Medical Virtual Assistance</h3><p class="org">Clinovate Virtual · Issued Nov 15, 2026</p><p class="tags"><span>Patient communication</span><span>Scheduling</span><span>EMR management</span><span>Healthcare admin</span></p></article>
       <article class="cert"><a href="assets/certs/cert-hipaa-training-us.png" target="_blank" rel="noopener"><img src="assets/certs/cert-hipaa-training-us.png" alt="HIPAA Compliance Training Program certificate" loading="lazy"></a>
@@ -213,6 +221,7 @@
         <h3>General VA Mastery Course</h3><p class="org">Your Best Virtual Assistant · Course completed</p><p class="tags"><span>Admin &amp; organization</span><span>Social media</span><span>GoHighLevel</span><span>Lead generation</span><span>Data entry</span><span>Executive VA support</span></p></article>
       <article class="cert"><a href="assets/certs/cert-social-armi-smm.jpg" target="_blank" rel="noopener"><img src="assets/certs/cert-social-armi-smm.jpg" alt="Social Media Management certificate from The Social Armi" loading="lazy"></a>
         <h3>Social Media Management</h3><p class="org">The Social Armi · 8 hours · Issued Nov 29, 2026</p><p class="tags"><span>Growth strategy</span><span>Content creation</span><span>Graphic design</span><span>Hashtag research</span></p></article>
+      </div>
     </div>
   </div>
 </section>
@@ -326,6 +335,6 @@
       <a href="https://commons.wikimedia.org/wiki/File:5506_-_Iseltwald_-_Brienzersee.JPG">Iseltwald</a> by Andrew Bossi (CC BY-SA 2.5). Photos resized and cropped for the web.</p>
   </div>
 </footer>
-<script src="main.js?v=4"></script>
+<script src="main.js?v=5"></script>
 </body>
 </html>

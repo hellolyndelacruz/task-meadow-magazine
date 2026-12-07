@@ -135,3 +135,40 @@
   });
   stage.addEventListener("pointerleave", function () { cancelAnimationFrame(raf); mag.style.transform = ""; });
 })();
+
+// Certificate deck: fan the cards; the one picked moves to the front and its details show in the panel
+(function () {
+  var deck = document.querySelector(".deck"), panel = document.getElementById("cert-panel");
+  if (!deck || !panel) return;
+  var cards = [].slice.call(deck.querySelectorAll(".dcard")), arts = [].slice.call(panel.querySelectorAll(".cert"));
+  var narrow = window.matchMedia("(max-width:520px)");
+  // fan slots: front, then alternating left/right further back
+  function slots() {
+    var s = narrow.matches ? 22 : 40;
+    return [[0, 0, -1.5], [-s, -10, -7], [s, -16, 6], [-s * 1.7, -24, -11], [s * 1.7, -30, 10]];
+  }
+  arts.forEach(function (a, k) {
+    var href = a.querySelector("a").getAttribute("href");
+    a.insertAdjacentHTML("afterbegin", '<p class="cert-count">Certificate ' + (k + 1) + " of " + arts.length + "</p>");
+    a.insertAdjacentHTML("beforeend", '<a class="btn solid" href="' + href + '" target="_blank" rel="noopener">View full certificate ↗</a>');
+  });
+  var order = cards.map(function (_, k) { return k; });
+  function show(i, focus) {
+    order = [i].concat(order.filter(function (k) { return k !== i; }));
+    var S = slots();
+    order.forEach(function (k, pos) {
+      var c = cards[k], p = S[pos] || S[S.length - 1];
+      c.style.setProperty("--x", p[0] + "px"); c.style.setProperty("--y", p[1] + "px"); c.style.setProperty("--r", p[2] + "deg");
+      c.style.setProperty("--z", 10 - pos);
+      c.classList.toggle("on", pos === 0);
+      c.setAttribute("aria-pressed", pos === 0 ? "true" : "false");
+    });
+    arts.forEach(function (a, k) { a.hidden = k !== i; });
+  }
+  cards.forEach(function (c, k) {
+    c.setAttribute("aria-label", c.querySelector("b").textContent + ", show details");
+    c.addEventListener("click", function () { show(k); });
+  });
+  narrow.addEventListener && narrow.addEventListener("change", function () { show(order[0]); });
+  show(0);
+})();
