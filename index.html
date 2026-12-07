@@ -11,8 +11,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,400;1,9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@500;600&family=Caveat:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
+<div class="progress" aria-hidden="true"><span></span></div>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">
@@ -40,18 +42,18 @@
 <section class="cover" aria-labelledby="mast">
   <div class="wrap">
     <div class="mast-row mono"><span>Manila → Zürich</span><span>The Task Meadow Journal</span><span>PHP 0 · Free issue</span></div>
-    <h1 id="mast" class="masthead">Task Meadow<span class="by">by Lyn</span></h1>
+    <h1 id="mast" class="masthead" aria-label="Task Meadow by Lyn">Task Meadow<span class="by">by Lyn</span></h1>
     <div class="mast-rule"><span>Tasks handled. Dreams in progress.</span></div>
 
     <div class="cover-grid">
       <figure class="cover-photo">
         <img src="assets/swiss/matterhorn.jpg" alt="The Matterhorn reflected in the Riffelsee lake" width="1920" height="1271">
         <figcaption class="mono">Cover: the Matterhorn, someday.</figcaption>
+        <svg class="sticker" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="ring" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs><circle cx="100" cy="100" r="98" fill="#c58a2b"/><g class="sticker-spin"><text font-family="IBM Plex Mono" font-size="15.5" font-weight="600" letter-spacing="3.2" fill="#22281b"><textPath href="#ring">OPEN TO MY FIRST VA ROLE · TASK MEADOW · </textPath></text></g><text x="100" y="96" text-anchor="middle" font-family="Fraunces" font-weight="900" font-size="40" fill="#22281b">8+</text><text x="100" y="122" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" font-weight="600" letter-spacing="1.5" fill="#22281b">YRS SUPPORT</text></svg>
       </figure>
 
       <div class="cover-story">
-        <p class="kicker">Cover story</p>
-        <h2 class="cover-h">Meet Lyn, the support pro ready for her <em>first VA role.</em></h2>
+                <h2 class="cover-h">Meet Lyn, the support pro ready for her <em>first VA role.</em></h2>
         <p class="dek">Eight-plus years of customer support and operations, now packed for virtual assistance in General Admin &amp; Customer Support.</p>
         <div class="byline">
           <img src="assets/lyn-photo.jpg" alt="Portrait of Lyn Dela Cruz" width="600" height="600">
@@ -64,7 +66,7 @@
       </div>
 
       <aside class="coverlines" aria-label="Inside this issue">
-        <p class="kicker">Inside</p>
+        <h2 class="inside-h">Inside this issue</h2>
         <ol>
           <li><a href="#services"><span class="pg">p.03</span>Four ways she can support your business</a></li>
           <li><a href="#climb"><span class="pg">p.04</span>The Career Climb: from line leader to SME</a></li>
@@ -74,19 +76,21 @@
           <li><a href="#northstar"><span class="pg">p.08</span>Why Switzerland? Her north star</a></li>
         </ol>
         <dl class="cover-stats">
-          <div><dt>8+</dt><dd>years in support</dd></div>
-          <div><dt>55</dt><dd>WPM typing</dd></div>
-          <div><dt>97%</dt><dd>accuracy</dd></div>
+          <div><dt><span class="count" data-to="8">8</span>+</dt><dd>years in support</dd></div>
+          <div><dt><span class="count" data-to="55">55</span></dt><dd>WPM typing</dd></div>
+          <div><dt><span class="count" data-to="97">97</span>%</dt><dd>accuracy</dd></div>
         </dl>
       </aside>
     </div>
   </div>
 </section>
 
+<div class="ticker" aria-label="Highlights"><div class="tk-track"><div class="tk-set"><span>Open to my first VA role</span><svg class="tk-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg><span>General Admin &amp; Customer Support</span><svg class="tk-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg><span>HIPAA-trained</span><svg class="tk-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg><span>Medical VA trained</span><svg class="tk-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg><span>55 WPM · 97% accuracy</span><svg class="tk-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg><span>8+ years in support &amp; operations</span><svg class="tk-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg><span>Book a free 30-min call</span><svg class="tk-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg></div><div class="tk-set" aria-hidden="true"><span>Open to my first VA role</span><svg class="tk-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg><span>General Admin &amp; Customer Support</span><svg class="tk-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg><span>HIPAA-trained</span><svg class="tk-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg><span>Medical VA trained</span><svg class="tk-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg><span>55 WPM · 97% accuracy</span><svg class="tk-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg><span>8+ years in support &amp; operations</span><svg class="tk-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg><span>Book a free 30-min call</span><svg class="tk-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg></div></div></div>
+
 <!-- PROFILE -->
 <section id="profile" class="sec" aria-labelledby="profile-h">
   <div class="wrap">
-    <header class="sec-head"><span class="folio">02</span><p class="kicker">The Profile</p><h2 id="profile-h">Hi, I’m Lyn.</h2></header>
+    <header class="sec-head"><div class="run"><span>The Profile</span><span>Task Meadow Journal · p.02</span></div><h2 id="profile-h">Hi, I’m Lyn.</h2></header>
     <div class="profile-grid">
       <div class="article cols">
         <p class="dropcap">I’m a customer support and operations professional based in Mabalacat City, Pampanga. For more than eight years at TaskUs I’ve handled customer, VIP and driver concerns across phone, chat and email, reviewed data for accuracy, and served as a Subject Matter Expert and Team Point of Contact.</p>
@@ -94,11 +98,11 @@
         <p>I’m now moving into virtual assistance. I’ve completed training in Medical Virtual Assistance, covering patient communication, appointment scheduling, EMR management and healthcare administration, and I’m HIPAA-trained for handling sensitive information.</p>
         <h3 class="subhead">How I work</h3>
         <p>I work well independently, adapt quickly to new tools and processes, and like leaving things clearer than I found them.</p>
-        <blockquote class="pull">“I like leaving things clearer than I found them.”</blockquote>
+        <blockquote class="pull"><mark>“I like leaving things clearer than I found them.”</mark></blockquote>
       </div>
 
       <aside class="factbox" aria-label="Quick facts">
-        <p class="kicker">Fact file</p>
+        <h3 class="fb-h">Fact file</h3>
         <dl>
           <div><dt>Name</dt><dd>Marilyn “Lyn” Dela Cruz</dd></div>
           <div><dt>Role</dt><dd>Aspiring Virtual Assistant</dd></div>
@@ -107,12 +111,12 @@
           <div><dt>Typing</dt><dd>55 WPM · 97% accuracy</dd></div>
           <div><dt>Status</dt><dd>Open to my first VA role</dd></div>
         </dl>
-        <p class="kicker mt">Education</p>
+        <h3 class="fb-h mt">Education</h3>
         <ul class="plain">
           <li><b>2013 – 2015</b> Vocational Course in Bookkeeping<br><span class="muted">Mary Our Help Technical Institute for Women · Mabalacat, Pampanga</span></li>
           <li><b>2010 – 2013</b> Secondary Education<br><span class="muted">Camachiles National High School · Mabalacat City, Pampanga</span></li>
         </ul>
-        <p class="kicker mt">Trained in</p>
+        <h3 class="fb-h mt">Trained in</h3>
         <p class="tags"><span>Medical Virtual Assistance</span><span>HIPAA compliance</span><span>Patient communication</span><span>Appointment scheduling</span><span>EMR management</span><span>General VA mastery</span><span>Social media management</span></p>
       </aside>
     </div>
@@ -122,7 +126,7 @@
 <!-- SERVICES -->
 <section id="services" class="sec tint" aria-labelledby="services-h">
   <div class="wrap">
-    <header class="sec-head"><span class="folio">03</span><p class="kicker">The Menu · Virtual Assistant Services</p><h2 id="services-h">How I can support your business</h2><p class="dek">Four services packed in my picnic basket, each one tied to the strengths I bring.</p></header>
+    <header class="sec-head"><div class="run"><span>The Menu · Virtual Assistant Services</span><span>Task Meadow Journal · p.03</span></div><h2 id="services-h">How I can support your business</h2><p class="dek">Four services packed in my picnic basket, each one tied to the strengths I bring.</p></header>
     <div class="menu">
       <article class="dish"><p class="num">01</p><p class="dish-name">The Admin Fondue</p><h3>Admin &amp; Records Support</h3><p>Organized files, clean spreadsheets, and records you can trust.</p><p class="tags"><span>Data Entry</span><span>Spreadsheets</span><span>Document Updates</span></p></article>
       <article class="dish"><p class="num">02</p><p class="dish-name">The Inbox Rösti</p><h3>Email &amp; Client Communication</h3><p>Timely, friendly replies that keep your clients informed.</p><p class="tags"><span>Email &amp; Chat Replies</span><span>Inquiries</span><span>Follow-ups</span></p></article>
@@ -144,15 +148,15 @@
 <!-- EXPERIENCE -->
 <section id="climb" class="sec" aria-labelledby="climb-h">
   <div class="wrap">
-    <header class="sec-head"><span class="folio">04</span><p class="kicker">Feature</p><h2 id="climb-h">The Career Climb</h2><p class="dek">Eleven years on the trail: the support, data quality, and team coordination experience I’ll bring to my first virtual assistance role.</p></header>
+    <header class="sec-head"><div class="run"><span>Feature</span><span>Task Meadow Journal · p.04</span></div><h2 id="climb-h">The Career Climb</h2><p class="dek">Eleven years on the trail: the support, data quality, and team coordination experience I’ll bring to my first virtual assistance role.</p></header>
 
-    <figure class="wide-photo">
+    <figure class="wide-photo unmask">
       <img src="assets/swiss/oeschinen.jpg" alt="Oeschinensee, a turquoise mountain lake below steep cliffs" width="1100" height="1465" loading="lazy">
       <dl class="stat-strip">
-        <div><dt>11</dt><dd>years working</dd></div>
-        <div><dt>8+</dt><dd>years at TaskUs</dd></div>
-        <div><dt>5</dt><dd>roles held</dd></div>
-        <div><dt>2</dt><dd>companies</dd></div>
+        <div><dt><span class="count" data-to="11">11</span></dt><dd>years working</dd></div>
+        <div><dt><span class="count" data-to="8">8</span>+</dt><dd>years at TaskUs</dd></div>
+        <div><dt><span class="count" data-to="5">5</span></dt><dd>roles held</dd></div>
+        <div><dt><span class="count" data-to="2">2</span></dt><dd>companies</dd></div>
       </dl>
     </figure>
 
@@ -174,7 +178,7 @@
         <div><h3>Event Ticketing Support Specialist</h3><p class="org">TaskUs</p>
         <ul><li>Supported ticket purchases, transfers, delivery, and account access</li><li>Handled refunds and cancellations per policy</li><li>Kept accurate records and escalated complex cases</li></ul></div>
       </article>
-      <blockquote class="pull wide">“Tasks handled. Dreams in progress.”</blockquote>
+      <blockquote class="pull wide"><mark>“Tasks handled. Dreams in progress.”</mark></blockquote>
       <article class="role">
         <p class="when mono">Apr 2018 — Feb 2020<br>1 yr 10 mos</p>
         <div><h3>Quality Assurance Analyst, Data Annotation</h3><p class="org">TaskUs · Team POC &amp; SME</p>
@@ -199,7 +203,7 @@
 <!-- CERTIFICATES -->
 <section id="credentials" class="sec tint" aria-labelledby="cred-h">
   <div class="wrap">
-    <header class="sec-head"><span class="folio">05</span><p class="kicker">Credentials</p><h2 id="cred-h">Certificates &amp; Training</h2><p class="dek">All completed in 2026. Select a certificate to view it in full.</p></header>
+    <header class="sec-head"><div class="run"><span>Credentials</span><span>Task Meadow Journal · p.05</span></div><h2 id="cred-h">Certificates &amp; Training</h2><p class="dek">All completed in 2026. Select a certificate to view it in full.</p></header>
     <div class="certs">
       <article class="cert"><a href="assets/certs/cert-clinovate-mva.png" target="_blank" rel="noopener"><img src="assets/certs/cert-clinovate-mva.png" alt="Medical Virtual Assistance certificate from Clinovate Virtual" loading="lazy"></a>
         <h3>Medical Virtual Assistance</h3><p class="org">Clinovate Virtual · Issued Nov 15, 2026</p><p class="tags"><span>Patient communication</span><span>Scheduling</span><span>EMR management</span><span>Healthcare admin</span></p></article>
@@ -218,7 +222,7 @@
 <!-- TOOLS -->
 <section id="index" class="sec" aria-labelledby="index-h">
   <div class="wrap">
-    <header class="sec-head"><span class="folio">06</span><p class="kicker">The Index · Tools &amp; Platforms</p><h2 id="index-h">The picnic backpack</h2><p class="dek">32 essentials I pack every day, from support desks to AI helpers.</p></header>
+    <header class="sec-head"><div class="run"><span>The Index · Tools &amp; Platforms</span><span>Task Meadow Journal · p.06</span></div><h2 id="index-h">The picnic backpack</h2><p class="dek">32 essentials I pack every day, from support desks to AI helpers.</p></header>
     <div class="index">
       <div><h3>Support <span>4</span></h3><dl><dt>Zendesk</dt><dd>Customer Support &amp; Ticketing</dd><dt>Salesforce</dt><dd>CRM &amp; Customer Management</dd><dt>Lightning</dt><dd>CRM, Account &amp; Case Management</dd><dt>Astra</dt><dd>Workflow Automation &amp; Escalation Platform</dd></dl></div>
       <div><h3>Communication <span>6</span></h3><dl><dt>Five9</dt><dd>Virtual Contact Center</dd><dt>Slack</dt><dd>Team Communication &amp; Collaboration</dd><dt>Microsoft Teams</dt><dd>Virtual Meetings &amp; Team Collaboration</dd><dt>Zoom</dt><dd>Video Meetings &amp; Collaboration</dd><dt>Amazon Connect</dt><dd>Cloud Contact Center &amp; Customer Engagement</dd><dt>Google Meet</dt><dd>Video Meetings &amp; Collaboration</dd></dl></div>
@@ -234,17 +238,17 @@
 <!-- LETTERS -->
 <section id="letters" class="sec dark" aria-labelledby="letters-h">
   <div class="wrap">
-    <header class="sec-head"><span class="folio">07</span><p class="kicker">Letters</p><h2 id="letters-h">What they say</h2><p class="dek">Words from the managers and team leaders I’ve worked with.</p></header>
+    <header class="sec-head"><div class="run"><span>Letters</span><span>Task Meadow Journal · p.07</span></div><h2 id="letters-h">What they say</h2><p class="dek">Words from the managers and team leaders I’ve worked with.</p></header>
     <div class="letters">
-      <figure class="letter"><p class="kicker">Universal Access and Systems Solutions</p><h3>An invaluable asset to team operations</h3>
+      <figure class="letter"><h3>An invaluable asset to team operations</h3>
         <blockquote>Lyn has been an essential Subject Matter Expert and Team POC on our account. Her ability to audit complex cases, lead insightful huddles, and guide teammates through process updates consistently raised our team’s performance and accuracy standards.</blockquote>
-        <figcaption><b>Bill Badilla</b> · Operations Manager</figcaption></figure>
-      <figure class="letter"><p class="kicker">EMAPTA</p><h3>Exceptional dedication to customer satisfaction</h3>
+        <figcaption><b>Bill Badilla</b>Operations Manager · Universal Access and Systems Solutions</figcaption></figure>
+      <figure class="letter"><h3>Exceptional dedication to customer satisfaction</h3>
         <blockquote>Lyn approaches every customer interaction with clarity, empathy, and efficiency. Whether handling high-volume chats or real-time delivery escalations, she delivers top-tier support that elevates the overall customer experience.</blockquote>
-        <figcaption><b>Jolina Chavenia</b> · Team Leader</figcaption></figure>
-      <figure class="letter"><p class="kicker">TaskUs</p><h3>Reliable, detail-oriented, and highly adaptable</h3>
+        <figcaption><b>Jolina Chavenia</b>Team Leader · EMAPTA</figcaption></figure>
+      <figure class="letter"><h3>Reliable, detail-oriented, and highly adaptable</h3>
         <blockquote>Lyn consistently exceeds quality targets through her strong attention to detail and proactive communication. She handles fast-paced environments with ease and is someone you can always rely on to keep operations running smoothly.</blockquote>
-        <figcaption><b>Rommel Cenzon</b> · Team Leader</figcaption></figure>
+        <figcaption><b>Rommel Cenzon</b>Team Leader · TaskUs</figcaption></figure>
     </div>
   </div>
 </section>
@@ -252,9 +256,9 @@
 <!-- DREAM -->
 <section id="northstar" class="sec" aria-labelledby="ns-h">
   <div class="wrap">
-    <header class="sec-head"><span class="folio">08</span><p class="kicker">Postcard · Next stop, Switzerland</p><h2 id="ns-h">My North Star</h2></header>
+    <header class="sec-head"><div class="run"><span>Postcard · Next stop, Switzerland</span><span>Task Meadow Journal · p.08</span></div><h2 id="ns-h">My North Star</h2></header>
     <div class="ns-grid">
-      <figure class="postcard">
+      <figure class="postcard unmask">
         <img src="assets/swiss/iseltwald.jpg" alt="Iseltwald village on the shore of Lake Brienz" width="1600" height="1200" loading="lazy">
         <figcaption><span class="hand">A picnic by the lake, someday.</span><span class="mono">Iseltwald · Lake Brienz</span></figcaption>
       </figure>
@@ -277,7 +281,7 @@
 <!-- CONTACT -->
 <section id="correspondence" class="sec tint" aria-labelledby="contact-h">
   <div class="wrap">
-    <header class="sec-head"><span class="folio">09</span><p class="kicker">Correspondence</p><h2 id="contact-h">Ready to hand off the busywork?</h2><p class="dek">Let me keep your inbox, calendar, records and client follow-ups running smoothly, so you can focus on growing your business.</p></header>
+    <header class="sec-head"><div class="run"><span>Correspondence</span><span>Task Meadow Journal · p.09</span></div><h2 id="contact-h">Ready to hand off the busywork?</h2><p class="dek">Let me keep your inbox, calendar, records and client follow-ups running smoothly, so you can focus on growing your business.</p></header>
     <div class="contact-grid">
       <form class="letterform" id="contact-form" data-w3f-key="96612d18-3069-4519-b983-5d1fff6cbc15" novalidate>
         <p class="hand">Dear Lyn,</p>
@@ -291,8 +295,8 @@
 
       <aside class="contact-side">
         <div class="call-card">
-          <p class="kicker">Free · 30 min · Google Meet / Zoom</p>
           <h3>Intro call with Lyn</h3>
+          <p class="cc-meta">Free · 30 min · Google Meet / Zoom</p>
           <p>Pick a time that works for you. Times are shown in your own time zone.</p>
           <a class="btn solid" href="https://calendly.com/hello-lyndelacruz/30min" target="_blank" rel="noopener">Book a free 30-min call</a>
         </div>
