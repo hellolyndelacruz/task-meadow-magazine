@@ -256,7 +256,7 @@ a{text-underline-offset:.18em;text-decoration-thickness:1px}
 /* cover */
 .cover-photo{position:relative}
 .cover-photo img{transform-origin:50% 60%}
-.sticker{position:absolute;width:132px;right:-30px;bottom:24px;filter:drop-shadow(0 10px 14px rgba(34,40,27,.28))}
+.sticker{position:absolute;width:132px;height:auto;right:-30px;bottom:24px;filter:drop-shadow(0 10px 14px rgba(34,40,27,.28))}
 .sticker-spin{transform-origin:100px 100px;animation:spin 22s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .masthead .ch{display:inline-block}
