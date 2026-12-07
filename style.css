@@ -453,3 +453,4 @@ a{text-underline-offset:.18em;text-decoration-thickness:1px}
 @media (max-width:980px){.cert-deck{grid-template-columns:1fr;gap:20px}.deck{height:470px}}
 @media (max-width:520px){.deck{height:420px}.dcard>b{font-size:18px}}
 @media (prefers-reduced-motion:reduce){.dcard,.js .cert-panel .cert{transition:none;animation:none}}
+#credentials{overflow-x:clip}
