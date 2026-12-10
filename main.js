@@ -145,7 +145,7 @@
   // fan slots: front, then alternating left/right further back
   function slots() {
     var s = narrow.matches ? 22 : 40;
-    return [[0, 0, -1.5], [-s, -10, -7], [s, -16, 6], [-s * 1.7, -24, -11], [s * 1.7, -30, 10]];
+    return [[0, 0, -1.5], [-s, -10, -7], [s, -16, 6], [-s * 1.7, -24, -11], [s * 1.7, -30, 10], [-s * 2.3, -36, -14]];
   }
   arts.forEach(function (a, k) {
     var href = a.querySelector("a").getAttribute("href");
